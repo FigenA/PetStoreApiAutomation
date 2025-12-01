@@ -1,0 +1,15 @@
+{
+  "plugins": [
+    {
+      "name": "Allure.SpecFlowPlugin",
+      "type": "Generator"
+    },
+    {
+      "name": "Allure.SpecFlowPlugin",
+      "type": "Runtime"
+    }
+  ],
+  "stepAssemblies": [
+    { "assembly": "Allure.SpecFlowPlugin" }
+  ]
+}
